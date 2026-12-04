@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,,Dataset loaded with 160 rows and 6 columns,Pass,T01_Normal.png
+T02,Missing or empty input,,TRUE,Pass,T02_Missing.png
+T03,Constraint violation,,FALSE,Pass,T03_constraint_violation.png
